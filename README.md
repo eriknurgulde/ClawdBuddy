@@ -57,6 +57,8 @@ Also: wears a [Santa hat](#christmas-mode) in the snow from December 1 to Januar
 
 **Controls:** tap / click = hop (and dismiss the `!` alert) · double tap / double click = next card · hold = pet it ♥
 
+**Window (screen version):** no title bar, just the little screen. **Drag** it to move it. Hover over it to show a **×** close button (top right) and **corner handles** to drag for resizing. Scrolling over it (or `+` / `-`) also resizes, `Esc` closes, `Home` puts it back in the corner. It remembers where you put it.
+
 ---
 
 ## Step 1: Connect Claude Code (everyone)
@@ -80,7 +82,7 @@ This adds a status line and a few hooks to `~/.claude/settings.json` (a backup i
 python web/webbuddy.py
 ```
 
-A small window appears in the bottom-right corner, just above the taskbar, and stays on top of other windows. Close it to stop it.
+A small window appears in the bottom-right corner, just above the taskbar, and stays on top of other windows. To stop it: hover and click **×**, right-click its taskbar button → *Close window*, or run `python web/webbuddy.py --stop`.
 
 **Start it automatically at login (Windows):**
 
@@ -256,6 +258,7 @@ curl $B/state     # screen version: status JSON
 
 ## Fixes
 
+- **Screen version has no title bar:** just the little screen, no name or minimize / maximize / close buttons. Drag to move, corner handles to resize, a hover **×** to close; it remembers its spot.
 - **Screen version stays above an auto-hiding taskbar:** Windows doesn't reserve space for a taskbar that auto-hides, so it used to slide up over the window. ClawdBuddy now keeps that space free.
 - **Christmas mode:** Santa hat and snow, automatic from December 1 to January 6, with `--christmas` / `--regular` to switch the running window live (see [Christmas mode](#christmas-mode)).
 - **Screen version can be colored:** `"color": true` in `web/config.json` tints usage, air quality, temperature and activity by meaning (see [Colors](#colors-screen-version)). Single color stays the default.
