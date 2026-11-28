@@ -57,7 +57,7 @@ Also: wears a [Santa hat](#christmas-mode) in the snow from December 1 to Januar
 
 **Controls:** tap / click = hop (and dismiss the `!` alert) · double tap / double click = next card · hold = pet it ♥
 
-**Window (screen version):** no title bar, just the little screen. **Drag** it to move it. Hover over it to show a **×** close button (top right) and **corner handles** to drag for resizing. Scrolling over it (or `+` / `-`) also resizes, `Esc` closes, `Home` puts it back in the corner. It remembers where you put it.
+**Window (screen version):** no title bar, just the little screen. **Drag** it to move it. Hover over it to show a **×** close button (top right) and **corner handles** (the other three corners). Drag a handle to resize: an outline shows the new size and it resizes when you let go, keeping the opposite corner in place. Scrolling over it (or `+` / `-`) resizes in small steps, `Esc` closes (click it first), `Home` puts it back in the corner at the default size. It remembers where you put it and how big.
 
 ---
 
